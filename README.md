@@ -1,12 +1,10 @@
 # Marco Aurelio Leal
 
-**Engenheiro de IA · Automação e dados**
+**Engenheiro de IA**
 
-Meu ponto de partida é entender como as pessoas trabalham. Onde a equipe perde tempo? Que informação faz falta na hora de decidir? A partir dessas perguntas, desenvolvo soluções que vão da automação de rotinas operacionais à análise de dados com inteligência artificial.
+Trabalho diretamente com clientes e equipes de negócio para entender um problema, definir como medir o resultado e colocar a solução em produção. Acompanho o uso com quem vive o processo e ajusto a aplicação com base no que funciona na prática.
 
 Sou graduando em Inteligência Artificial e trabalho principalmente com Python.
-
-**Como conferir uma resposta gerada por IA?** No DataTalk, a pessoa pode examinar a consulta SQL e os dados retornados. No SourceMind, pode comparar a resposta com os trechos dos documentos originais.
 
 ## Projetos em destaque
 
