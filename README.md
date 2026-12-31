@@ -1,8 +1,10 @@
 # Marco Aurelio Leal
 
-**Desenvolvedor Python · Inteligência artificial e automação**
+**Engenheiro de IA · Automação e dados**
 
-Sou graduando em Inteligência Artificial. Desenvolvo APIs e aplicações que ajudam pessoas a consultar dados, encontrar informações em documentos e automatizar tarefas.
+Meu ponto de partida é entender como as pessoas trabalham. Onde a equipe perde tempo? Que informação faz falta na hora de decidir? A partir dessas perguntas, desenvolvo soluções que vão da automação de rotinas operacionais à análise de dados com inteligência artificial.
+
+Sou graduando em Inteligência Artificial e trabalho principalmente com Python.
 
 **Como conferir uma resposta gerada por IA?** No DataTalk, a pessoa pode examinar a consulta SQL e os dados retornados. No SourceMind, pode comparar a resposta com os trechos dos documentos originais.
 
